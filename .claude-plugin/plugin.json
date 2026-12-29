@@ -8,10 +8,10 @@
     "url": "https://bastean.com"
   },
   "homepage": "https://bastean.com",
-  "repository": "https://github.com/bbastean/evidence-check-bai",
-  "supportUrl": "https://github.com/bbastean/evidence-check-bai/issues",
-  "documentationUrl": "https://github.com/bbastean/evidence-check-bai#readme",
-  "privacyPolicyUrl": "https://github.com/bbastean/evidence-check-bai/blob/main/PRIVACY.md",
+  "repository": "https://github.com/bbastean/evidence-checker-bai",
+  "supportUrl": "https://github.com/bbastean/evidence-checker-bai/issues",
+  "documentationUrl": "https://github.com/bbastean/evidence-checker-bai#readme",
+  "privacyPolicyUrl": "https://github.com/bbastean/evidence-checker-bai/blob/main/PRIVACY.md",
   "license": "Apache-2.0",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [

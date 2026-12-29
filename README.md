@@ -24,7 +24,7 @@ It has two depth modes: a quick verification for checking one or a few claims, w
 
 Evidence Checker BAI is [listed in Anthropic's Claude directory](https://claude.ai/customize/plugins/id/16ba936e-2439-42ff-85fe-d214a60f5a3a%40anthropic-plugin-directory?via=directory). In Claude, open the directory, search for "Evidence Checker BAI" and select Install. It works in Claude chat, Cowork and Claude Code.
 
-To add it from GitHub instead, or to upload the skill to Claude.ai on its own, follow the setup steps in the notes of the [latest release](https://github.com/bbastean/evidence-check-bai/releases/latest). Each release has the skill zip attached.
+To add it from GitHub instead, or to upload the skill to Claude.ai on its own, follow the setup steps in the notes of the [latest release](https://github.com/bbastean/evidence-checker-bai/releases/latest). Each release has the skill zip attached.
 
 ## Using it
 

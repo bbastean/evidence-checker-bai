@@ -32,4 +32,4 @@ Changes to this policy are made in this repository, so the full history is in th
 
 ## Contact
 
-Questions or concerns: open an issue at https://github.com/bbastean/evidence-check-bai/issues, or contact Bastean AI Consulting through https://bastean.com.
+Questions or concerns: open an issue in this repository's GitHub Issues, or contact Bastean AI Consulting through its website, listed in the README.

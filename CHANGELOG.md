@@ -2,9 +2,10 @@
 
 ## 1.3.0 (unreleased)
 
-- The repository is now `bbastean/evidence-check-bai` (formerly `BAI_Evidence_Check`). GitHub redirects the old address.
-- Added a privacy policy (`PRIVACY.md`), linked from plugin.json and the README.
-- plugin.json now names the icon file in its `icon` field.
+- Reference files name other files with a folder (./research-request-guide.md), so the directory's check doesn't read them as web addresses.
+- The GitHub repository is renamed evidence-checker-bai, to match the plugin's name (formerly BAI_Evidence_Check). GitHub redirects the old address.
+- Added a privacy policy (./PRIVACY.md), linked from .claude-plugin/plugin.json and the README.
+- .claude-plugin/plugin.json now names the icon file in its `icon` field.
 - The README links to the Claude directory listing and no longer carries setup commands. Setup steps now live in each GitHub release's notes, and each release has the skill zip attached.
 
 ## 1.2.0 (2026-11-16)
