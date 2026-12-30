@@ -20,16 +20,11 @@ When you ask Claude for research, the skill has it:
 
 It has two depth modes: a quick verification for checking one or a few claims, which ends with a short validation summary, and a full structured research report.
 
-## Install
+## Get it
 
-From the Claude directory: search for "Evidence Checker BAI" and select Install.
+Evidence Checker BAI is [listed in Anthropic's Claude directory](https://claude.ai/customize/plugins/id/16ba936e-2439-42ff-85fe-d214a60f5a3a%40anthropic-plugin-directory?via=directory). In Claude, open the directory, search for "Evidence Checker BAI" and select Install. It works in Claude chat, Cowork and Claude Code.
 
-From GitHub in Claude Code:
-
-```
-/plugin marketplace add bbastean/BAI_Evidence_Check
-/plugin install evidence-checker-bai@bastean-ai
-```
+To add it from GitHub instead, or to upload the skill to Claude.ai on its own, follow the setup steps in the notes of the [latest release](https://github.com/bbastean/evidence-checker-bai/releases/latest). Each release has the skill zip attached.
 
 ## Using it
 
@@ -50,6 +45,10 @@ The framework is topic-neutral. To add rules for your field (authoritative sourc
 ## What this plugin runs, sends and fetches
 
 This plugin contains only written instructions (Markdown files). It has no scripts, hooks, MCP servers or bundled code, and it sends no data anywhere. It asks Claude to use whatever web search and page-fetch tools your Claude environment already provides, so the pages Claude visits during research are fetched by those tools under your existing settings. If no web tools are available, the skill tells Claude to work only from documents you supply and to mark everything else as unverified.
+
+## Privacy
+
+Evidence Checker BAI collects nothing. Bastean AI Consulting never sees your requests or reports. See [PRIVACY.md](PRIVACY.md) for the plugin's privacy policy.
 
 ## Limitations
 
