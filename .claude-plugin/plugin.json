@@ -1,7 +1,7 @@
 {
   "name": "evidence-checker-bai",
   "displayName": "Evidence Checker BAI",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Verified, source-backed research for Claude: fetch-before-cite verification, triangulation, confidence labels, equal scrutiny for dissent. Each report comes as a clean version, an Evidence Check version with labeled claims, and a Validation Report. Topic-neutral, with a template for domain modules.",
   "author": {
     "name": "Brian Bastean, Bastean AI Consulting",
@@ -13,7 +13,6 @@
   "documentationUrl": "https://github.com/bbastean/evidence-checker-bai#readme",
   "privacyPolicyUrl": "https://github.com/bbastean/evidence-checker-bai/blob/main/PRIVACY.md",
   "license": "Apache-2.0",
-  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "research",
     "fact-checking",
