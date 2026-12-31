@@ -6,7 +6,7 @@ Evidence Checker BAI is a free, open-source plugin published by Brian Bastean, B
 
 ## What the plugin is
 
-Evidence Checker BAI is a set of written instructions (a skill) for Claude. It contains Markdown, JSON and image files only. It has no server, no database, no analytics, no MCP servers, no hooks and no code that makes network requests.
+Evidence Checker BAI is a set of written instructions (a skill) for Claude. It contains Markdown and JSON files only. It has no server, no database, no analytics, no MCP servers, no hooks and no code that makes network requests.
 
 ## What Bastean AI Consulting collects
 
